@@ -1,0 +1,20 @@
+{
+  "name": "isdiak-cloud",
+  "version": "1.0.0",
+  "description": "Manage IsDiak Cloud web hosting, DNS and domains, mailboxes, organizations and projects.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "isdiak-cloud": {
+      "type": "http",
+      "url": "https://mcp.isdiak.cloud/mcp/isdiak/cloud/v1",
+      "oauth": {
+        "enabled": true,
+        "clientId": "mcp-gemini-cli",
+        "redirectUri": "http://127.0.0.1:7777/oauth/callback",
+        "scopes": [
+          "mcp:invoke"
+        ]
+      }
+    }
+  }
+}
