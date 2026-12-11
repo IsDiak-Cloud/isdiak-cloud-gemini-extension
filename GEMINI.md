@@ -16,6 +16,7 @@ How to work with it:
   web applications, databases), say what will change and ask the user to confirm.
 - Deleting a zone, a domain, a mailbox, a web application or a database cannot be undone.
 - If a call answers 401, ask the user to run `/mcp auth isdiak-cloud`. A 403 means the user's role does not allow
-  the action in that organization. A 429 means the rate limit was reached: wait a minute before retrying.
+  the action in that organization. A 429 means the rate limit was reached: wait the number of seconds given by the
+Retry-After header of that response before retrying.
 
 Documentation: https://www.isdiak.cloud/docs/en/api-publique/mcp
